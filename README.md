@@ -6,7 +6,7 @@ I connect systems that were never designed to talk to each other: CRMs and websi
 ### What I build
 
 - **Integrations:** webhooks, one database shared by a CRM and a website, idempotent event processing, signed payloads.
-- **Cameras and devices:** IP cameras and intercoms connected to web and mobile apps.
+- **Cameras and devices:** IP telephony (Grandstream PBX), IP cameras and intercoms, connected to CRMs and to web and mobile apps.
 - **AI integrations:** LLMs embedded in business workflows.
 - **Cross-platform apps:** web, Android, iOS and desktop.
 
@@ -22,6 +22,12 @@ I connect systems that were never designed to talk to each other: CRMs and websi
 Each of my own repositories has a README with an architecture diagram, the design decisions, known limitations and tests that run without external services.
 
 ### Client work (private repositories, can be shown on request)
+
+- **IP telephony ↔ CRM integration.**
+  - Middleware that connects two Grandstream UCM6304 PBXs with amoCRM.
+  - PBX call webhooks are turned into amoCRM calls, with contact and lead resolution by phone number and call recordings attached.
+  - Live call events reach an amoCRM widget over an authenticated WebSocket.
+  - Self-hosted on the client's server behind Cloudflare Tunnel, with Postgres, Redis, backups and runbooks. *TypeScript · Fastify · Redis · PostgreSQL · Docker*
 
 - **Mobile app with phone-number login.**
   - Flutter client and a Dart backend on Serverpod.
