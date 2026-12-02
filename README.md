@@ -1,16 +1,20 @@
-## Hi 👋
+# Hi everyone :wave:
 
-**Solution architect and full-stack developer from Tashkent.**
-I connect systems that were never designed to talk to each other: CRMs and websites, IP cameras and intercoms, LLMs and business processes. Writing code since I was 12.
+I'm a solution architect and full-stack developer from Tashkent 🇺🇿.
+I connect systems that were never designed to talk to each other: CRMs and websites, IP telephony and cameras, LLMs and business processes. Writing code since I was 12.
 
-### What I build
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,fastapi,flutter,dart,postgres,sqlite,redis,docker,git,php,wordpress&perline=14" alt="Python, TypeScript, JavaScript, Node.js, FastAPI, Flutter, Dart, PostgreSQL, SQLite, Redis, Docker, Git, PHP, WordPress" />
+</p>
+
+## What I build 🧩
 
 - **Integrations:** webhooks, one database shared by a CRM and a website, idempotent event processing, signed payloads.
-- **Cameras and devices:** IP telephony (Grandstream PBX), IP cameras and intercoms, connected to CRMs and to web and mobile apps.
+- **Telephony and devices:** IP PBX (Grandstream), IP cameras and intercoms, connected to CRMs and to web and mobile apps.
 - **AI integrations:** LLMs embedded in business workflows.
 - **Cross-platform apps:** web, Android, iOS and desktop.
 
-### Featured projects
+## Featured projects 📌
 
 | Project | What it shows |
 |---|---|
@@ -21,14 +25,15 @@ I connect systems that were never designed to talk to each other: CRMs and websi
 
 Each of my own repositories has a README with an architecture diagram, the design decisions, known limitations and tests that run without external services.
 
-### Client work (private repositories, can be shown on request)
+## Client work 💼
+
+These repositories are private; I can walk you through the code on request.
 
 - **IP telephony ↔ CRM integration.**
   - Middleware that connects two Grandstream UCM6304 PBXs with amoCRM.
   - PBX call webhooks are turned into amoCRM calls, with contact and lead resolution by phone number and call recordings attached.
   - Live call events reach an amoCRM widget over an authenticated WebSocket.
   - Self-hosted on the client's server behind Cloudflare Tunnel, with Postgres, Redis, backups and runbooks. *TypeScript · Fastify · Redis · PostgreSQL · Docker*
-
 - **Mobile app with phone-number login.**
   - Flutter client and a Dart backend on Serverpod.
   - SMS one-time codes through Eskiz, with hashed single-use storage, rate limiting and a brute-force guard.
@@ -45,6 +50,45 @@ Each of my own repositories has a README with an architecture diagram, the desig
   - Multilingual UI.
   - A server-side booking proxy that keeps the booking API token out of the browser. *TypeScript · React*
 
-### Stack
+<details>
+<summary>
+  More stuff about me
+</summary>
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,fastapi,postgres,sqlite,redis,docker,git,php,wordpress&perline=12" alt="Python, TypeScript, JavaScript, Node.js, FastAPI, PostgreSQL, SQLite, Redis, Docker, Git, PHP, WordPress" />
+### Languages in public repositories 📊
+
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=Alex1Senpai&layout=compact&hide_border=true&hide=mako,dockerfile" alt="Top languages" />
+</a>
+
+Most of my client work lives in private repositories, so this chart covers only part of it.
+
+## My skills 📜
+
+### Integrations
+
+- amoCRM / Kommo API: leads, contacts, calls, notes, tasks, OAuth, desktop widgets
+- Webhooks: Typeform with HMAC verification, PBX call events
+- Telegram Bot API
+- Grandstream UCM IP PBX
+- SMS gateways (Eskiz)
+
+### Backend
+
+- Python: FastAPI, SQLAlchemy, asyncio
+- TypeScript / Node.js: Express, Fastify
+- Dart: Serverpod
+- PHP, WordPress
+
+### Mobile and desktop
+
+- Flutter (Android, iOS)
+- Flet (Windows, Android)
+
+### Data and infrastructure
+
+- PostgreSQL, SQLite, Redis
+- Docker, Cloudflare Tunnel, Vercel, Neon
+- Testing: pytest, node:test, Vitest
+
+</details>
