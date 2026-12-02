@@ -23,6 +23,11 @@ Each of my own repositories has a README with an architecture diagram, the desig
 
 ### Client work (private repositories, can be shown on request)
 
+- **Mobile app with phone-number login.**
+  - Flutter client and a Dart backend on Serverpod.
+  - SMS one-time codes through Eskiz, with hashed single-use storage, rate limiting and a brute-force guard.
+  - Session tokens with an audit log, and biometric re-login.
+  - CI/CD, an ERD of the schema, and tests. *Flutter · Dart · Serverpod · PostgreSQL*
 - **Admissions analytics inside amoCRM.**
   - Eight dashboard widgets rendered on the amoCRM desktop.
   - Stale-while-revalidate caching, so a slow or rate-limited CRM API never blanks a widget.
