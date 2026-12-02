@@ -1,6 +1,6 @@
 # Hi everyone :wave:
 
-I'm a solution architect and full-stack developer from Tashkent 🇺🇿.
+I'm a solution architect and full-stack developer from Tashkent, Uzbekistan.
 I connect systems that were never designed to talk to each other: CRMs and websites, IP telephony and cameras, LLMs and business processes. Writing code since I was 12.
 
 <p>
