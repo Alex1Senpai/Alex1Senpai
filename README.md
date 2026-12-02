@@ -50,6 +50,12 @@ These repositories are private; I can walk you through the code on request.
   - Multilingual UI.
   - A server-side booking proxy that keeps the booking API token out of the browser. *TypeScript · React*
 
+## Get in touch 📫
+
+[![Telegram](https://img.shields.io/badge/Telegram-%40Lextendity-26A5E4?logo=telegram&logoColor=white)](https://t.me/Lextendity)
+
+Happy to talk about integrations, a project, or a role.
+
 <details>
 <summary>
   More stuff about me
